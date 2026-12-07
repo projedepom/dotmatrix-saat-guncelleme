@@ -1,12 +1,12 @@
 {
   "deneme": {
-    "surum": 3,
-    "ad": "1.0.2",
-    "dosya": "saat-kilitli-1.0.2.sif",
-    "boy": 1445888,
-    "not": "kilitli kanal: indirme duzeltmesi",
+    "surum": 26,
+    "ad": "1.4.9",
+    "dosya": "saat-kilitli-1.4.9.sif",
+    "boy": 1576960,
+    "not": "kilitli kanal 5E54 denemesi: Wi-Fi nobetcisi duzeltmesi + eslestirme LED",
     "kimlikler": [
-      "1C2904BF5D34"
+      "1C2904BF5E54"
     ]
   },
   "kararli": {
