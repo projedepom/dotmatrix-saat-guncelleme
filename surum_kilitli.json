@@ -1,10 +1,10 @@
 {
   "deneme": {
-    "surum": 26,
-    "ad": "1.4.9",
-    "dosya": "saat-kilitli-1.4.9.sif",
+    "surum": 27,
+    "ad": "1.4.10",
+    "dosya": "saat-kilitli-1.4.10.sif",
     "boy": 1576960,
-    "not": "kilitli kanal 5E54 denemesi: Wi-Fi nobetcisi duzeltmesi + eslestirme LED",
+    "not": "kilitli kanal 5E54 denemesi: acilis cokmesi duzeltmesi (dns_clear_cache lwIP kilidi altinda)",
     "kimlikler": [
       "1C2904BF5E54"
     ]
